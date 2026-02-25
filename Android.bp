@@ -1,0 +1,15 @@
+
+
+cc_binary {
+
+    name: "raspi-gpio",
+    srcs: ["raspi-gpio.c"],
+    vendor: true,
+
+    cflags: [
+        "-Wno-sign-compare",
+        "-Wno-unused-parameter",
+        "-Wno-unused-variable",
+    ],
+
+}
